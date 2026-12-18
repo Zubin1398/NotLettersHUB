@@ -2,6 +2,33 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.sixth/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+build/
+dist/
+release/
+
+*.exe
+*.msi
+*.zip
+
+accounts.json
+app_settings.json
+
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
 
 # C extensions
 *.so

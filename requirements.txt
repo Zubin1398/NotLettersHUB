@@ -1,0 +1,3 @@
+flet>=0.85.1,<0.86.0
+requests>=2.32.0
+beautifulsoup4>=4.12

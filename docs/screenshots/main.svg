@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Схема интерфейса NotLettersHUB: аккаунты, список писем и HTML-письмо с кнопками">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0d1729"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" rx="22" fill="url(#bg)"/>
+
+  <rect x="24" y="20" width="1152" height="50" rx="10" fill="#10192b" stroke="#1b2a40"/>
+  <rect x="40" y="30" width="132" height="30" rx="8" fill="#0d2238" stroke="#1e3956"/>
+  <text x="106" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#cfe8ff">Настройки API</text>
+  <rect x="184" y="30" width="126" height="30" rx="8" fill="#0d2238" stroke="#1e3956"/>
+  <text x="247" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#cfe8ff">Обновить всё</text>
+  <rect x="1002" y="29" width="158" height="32" rx="8" fill="#0d2238" stroke="#1e3956"/>
+  <circle cx="1020" cy="45" r="5" fill="none" stroke="#7dd3fc" stroke-width="1.6"/>
+  <text x="1034" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cfe8ff">Аккаунтов: 12</text>
+
+  <rect x="24" y="84" width="252" height="552" rx="10" fill="#10192b" stroke="#1b2a40"/>
+  <text x="40" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#e6f1ff">Аккаунты</text>
+  <text x="258" y="112" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#7c93ad">‹</text>
+
+  <rect x="40" y="126" width="104" height="30" rx="8" fill="#22d3ee"/>
+  <text x="92" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#06202b">+ Новый</text>
+  <rect x="154" y="126" width="104" height="30" rx="8" fill="#0d2238" stroke="#1e3956"/>
+  <text x="206" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#cfe8ff">TXT</text>
+
+  <text x="42" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8fb8dd">⚙ Фильтры</text>
+  <line x1="40" y1="194" x2="260" y2="194" stroke="#25314a"/>
+
+  <rect x="38" y="206" width="224" height="70" rx="8" fill="#193150" stroke="#2a527a"/>
+  <text x="50" y="226" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">1.</text>
+  <text x="72" y="226" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Основной аккаунт</text>
+  <rect x="194" y="215" width="48" height="16" rx="8" fill="#17314e"/>
+  <text x="218" y="227" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#a5f3fc">Работа</text>
+  <text x="246" y="227" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fcd34d">★</text>
+  <text x="72" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">✉ first@example.com</text>
+  <text x="72" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">Последнее: 18.12.2026 12:40</text>
+
+  <rect x="38" y="284" width="224" height="70" rx="8" fill="#121a2b" stroke="#1c2940"/>
+  <text x="50" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">2.</text>
+  <text x="72" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#e6f1ff">Резервный аккаунт</text>
+  <text x="242" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#7c93ad">☆</text>
+  <text x="72" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">✉ second@example.com</text>
+  <text x="72" y="342" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#7c93ad">Новых писем нет</text>
+
+  <rect x="38" y="362" width="224" height="70" rx="8" fill="#121a2b" stroke="#1c2940"/>
+  <text x="50" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">3.</text>
+  <text x="72" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#86efac">Магазин</text>
+  <rect x="186" y="371" width="54" height="16" rx="8" fill="#17314e"/>
+  <text x="213" y="383" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#a5f3fc">Покупки</text>
+  <text x="72" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">✉ shop@example.com</text>
+  <text x="72" y="420" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#86efac">Есть новые письма</text>
+
+  <rect x="38" y="440" width="224" height="70" rx="8" fill="#121a2b" stroke="#1c2940"/>
+  <text x="50" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">4.</text>
+  <text x="72" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#e6f1ff">Импорт 1</text>
+  <text x="72" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">✉ import1@example.com</text>
+  <text x="72" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#7c93ad">Последнее: 17.12.2026 19:20</text>
+
+  <rect x="38" y="518" width="224" height="70" rx="8" fill="#121a2b" stroke="#1c2940"/>
+  <text x="50" y="538" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">5.</text>
+  <text x="72" y="538" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#e6f1ff">Банк</text>
+  <text x="246" y="538" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fcd34d">★</text>
+  <text x="72" y="558" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">✉ bank@example.com</text>
+  <text x="72" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#7c93ad">Новых писем нет</text>
+  <text x="38" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#64748b">Всего: 12 · избранные и сортировка в «Фильтрах»</text>
+
+  <rect x="288" y="84" width="430" height="552" rx="10" fill="#10192b" stroke="#1b2a40"/>
+  <rect x="300" y="96" width="406" height="40" rx="8" fill="#0d2238" stroke="#1e3956"/>
+  <text x="316" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6f1ff">Письма</text>
+  <rect x="588" y="102" width="104" height="28" rx="8" fill="#22d3ee"/>
+  <text x="640" y="121" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#06202b">⟳ Обновить</text>
+
+  <rect x="300" y="144" width="406" height="34" rx="12" fill="#121a2b" stroke="#1c2940"/>
+  <circle cx="318" cy="160" r="5" fill="none" stroke="#7c93ad" stroke-width="1.6"/>
+  <line x1="322" y1="164" x2="327" y2="169" stroke="#7c93ad" stroke-width="1.6"/>
+  <text x="336" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">Поиск по письмам</text>
+
+  <text x="302" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#cfe8ff">Основной аккаунт · first@example.com</text>
+  <text x="706" y="200" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8fb8dd">Писем: 3</text>
+  <line x1="300" y1="212" x2="706" y2="212" stroke="#25314a"/>
+
+  <rect x="300" y="224" width="406" height="82" rx="14" fill="#193150" stroke="#2a527a"/>
+  <text x="316" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">fakecrime.bio</text>
+  <text x="690" y="248" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#7dd3fc">◉</text>
+  <text x="316" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">noreply@fakecrime.bio</text>
+  <text x="316" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#e6f1ff">Проверка входа — код 216925</text>
+  <text x="316" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#8fb8dd">18.12.2026 12:40</text>
+
+  <rect x="300" y="316" width="406" height="82" rx="14" fill="#121a2b" stroke="#1c2940"/>
+  <text x="316" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6f1ff">Discord</text>
+  <text x="316" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">noreply@discord.com</text>
+  <text x="316" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#e6f1ff">Новое устройство входа</text>
+  <text x="316" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#8fb8dd">18.12.2026 11:02</text>
+
+  <rect x="300" y="408" width="406" height="82" rx="14" fill="#121a2b" stroke="#1c2940"/>
+  <text x="316" y="432" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6f1ff">Магазин</text>
+  <text x="316" y="450" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#b6c2d2">orders@shop.example</text>
+  <text x="316" y="468" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#e6f1ff">Ваш заказ №4821 отправлен</text>
+  <text x="316" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#8fb8dd">17.12.2026 19:20</text>
+
+  <text x="503" y="576" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Кэш писем и разобранного HTML — в памяти</text>
+  <text x="503" y="596" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Повторный клик по аккаунту не шлёт лишний запрос</text>
+
+  <rect x="730" y="84" width="446" height="552" rx="10" fill="#10192b" stroke="#1b2a40"/>
+  <rect x="742" y="96" width="422" height="86" rx="8" fill="#0d2238" stroke="#1e3956"/>
+  <text x="756" y="121" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#e6f1ff">Проверка входа</text>
+  <text x="756" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#b6c2d2">Отправитель: fakecrime.bio &lt;noreply@fakecrime.bio&gt;</text>
+  <text x="756" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8fb8dd">Дата: 18.12.2026 12:40</text>
+  <text x="1148" y="160" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fcd34d">Избранная почта · API star</text>
+  <line x1="742" y1="194" x2="1164" y2="194" stroke="#25314a"/>
+
+  <text x="742" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6f1ff">Содержимое письма</text>
+  <rect x="906" y="200" width="112" height="24" rx="6" fill="#0d2238" stroke="#1e3956"/>
+  <rect x="908" y="202" width="54" height="20" rx="5" fill="#22d3ee"/>
+  <text x="935" y="216" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#06202b">HTML</text>
+  <text x="991" y="216" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#8fb8dd">Текст</text>
+  <text x="1164" y="216" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#7dd3fc">Открыть в браузере</text>
+
+  <rect x="742" y="230" width="422" height="392" rx="8" fill="#f7f8fa"/>
+  <text x="760" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1c1917">Проверка входа</text>
+  <text x="760" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1c1917">Если вход запросили не вы, <tspan font-weight="700" fill="#5865f2">сбросьте свой пароль</tspan></text>
+  <text x="760" y="301" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1c1917"><tspan font-weight="700" fill="#5865f2">и выйдите из учётной записи</tspan> на всех устройствах.</text>
+
+  <rect x="760" y="316" width="386" height="82" rx="12" fill="#f5f5f4" stroke="#e7e5e4"/>
+  <text x="780" y="356" font-family="Consolas, monospace" font-size="32" font-weight="700" letter-spacing="6" fill="#1c1917">216925</text>
+  <text x="780" y="380" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#57534e">This code expires in 10 minutes.</text>
+
+  <rect x="760" y="414" width="112" height="36" rx="18" fill="#d91a47"/>
+  <text x="816" y="437" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Support</text>
+  <rect x="884" y="414" width="176" height="36" rx="4" fill="#5865f2"/>
+  <text x="972" y="437" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Подтвердить вход</text>
+
+  <line x1="760" y1="478" x2="1146" y2="478" stroke="#d9dee7"/>
+  <text x="768" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1c1917">Товар</text>
+  <text x="1060" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#1c1917">Цена</text>
+  <line x1="760" y1="494" x2="1146" y2="494" stroke="#d9dee7"/>
+  <text x="768" y="510" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#1c1917">Хлеб</text>
+  <text x="1060" y="510" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#1c1917">100 ₽</text>
+  <line x1="760" y1="520" x2="1146" y2="520" stroke="#d9dee7"/>
+  <text x="768" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#1c1917">Молоко</text>
+  <text x="1060" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#1c1917">80 ₽</text>
+  <line x1="760" y1="546" x2="1146" y2="546" stroke="#d9dee7"/>
+
+  <text x="760" y="588" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#57534e">Best regards,</text>
+  <text x="760" y="604" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#57534e">fakecrime</text>
+
+  <rect x="24" y="648" width="1152" height="36" rx="10" fill="#10192b" stroke="#1b2a40"/>
+  <circle cx="44" cy="666" r="7" fill="none" stroke="#7dd3fc" stroke-width="1.6"/>
+  <text x="44" y="670" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#7dd3fc">i</text>
+  <text x="62" y="670" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#b6c2d2">Загружено писем: 3.</text>
+  <text x="1160" y="670" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">NotLettersHUB v2.1.0</text>
+</svg>
